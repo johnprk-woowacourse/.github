@@ -294,7 +294,7 @@ _미션별 회고는 위 표의 📖 링크에, 아래는 미션을 진행하며
 ### 🚀 프로젝트와 회고
 
 | 주차 | 기록 | 회고 |
-|:---:|:---|:---:|
+|:---:|:---|:---|
 | 1주차 | 나가개 프로토타입과 사용자 인터뷰, 유도 질문을 돌아본 과정 | [📖 나가개](https://johnprk.github.io/woowacourse/level3-week1/) |
 | 2~3주차 | 가설 검증과 팀 빌딩을 돌아보고 나가개를 접기까지 | [📖 나가개를 접었다](https://johnprk.github.io/woowacourse/level3-week2-3/) |
 | 4~5주차 | 비비디 합류, 결혼 준비 도메인 조사와 MVP 범위 조정 | [📖 기능을 줄이자고 했다](https://johnprk.github.io/woowacourse/level3-week4-5/) |
