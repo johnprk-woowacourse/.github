@@ -12,6 +12,8 @@
 [![Blog](https://img.shields.io/badge/Blog-johnprk.github.io-222222?style=flat-square&logo=githubpages)](https://johnprk.github.io/)
 [![Woowacourse](https://img.shields.io/badge/우아한테크코스-8기_백엔드-52C41A?style=flat-square)](https://github.com/woowacourse)
 
+[Level 1](#-level-1) · [Level 2](#-level-2) · [Level 3](#-level-3) · [Level 4](#-level-4) · [AI 도구](#-ai와-함께-만든-도구)
+
 </div>
 
 <br />
@@ -50,6 +52,10 @@
 
 <br />
 
+### ✍️ 레벨 회고
+
+* [레벨1 글쓰기: 기록하면서 알게 된 내 생각](https://github.com/JohnPrk/woowa-writing/blob/main/LEVEL%201%20%ED%8B%B0%EB%89%B4.md)
+
 ### 📝 학습
 * [AI에게 회고를 위임하면서 토큰 1억 개를 썼다](https://johnprk.github.io/ai/tokens-100m/)
 
@@ -73,7 +79,7 @@
 
 ### 🗓 기간
 
-`2026.04.27 ~ (진행 중)`
+`2026.04.27 ~ 06` (선택 미션 포함)
 
 <br />
 
@@ -139,7 +145,7 @@
 <td>예약 취소 시 대기 자동 승계와 트랜잭션 경계 설계</td>
 <td align="center"><a href="https://github.com/JohnPrk/spring-roomescape-waiting2">repo</a></td>
 <td align="center"><a href="https://github.com/woowacourse/spring-roomescape-waiting/pull/447">#447</a></td>
-<td align="center">예정</td>
+<td align="center">미게시</td>
 </tr>
 <tr>
 <td align="center">7주차<br />(선택)</td>
@@ -172,7 +178,7 @@
 </tr>
 <tr>
 <td>🔌 방탈출 예약 외부 API 연동 — 3단계</td>
-<td>방탈출 예약에 외부 API 연동 (3단계, 진행 중)</td>
+<td>방탈출 예약에 외부 API 연동 (3단계)</td>
 <td align="center"><a href="https://github.com/woowacourse/spring-roomescape-waiting/pull/699">#699</a></td>
 </tr>
 </tbody>
@@ -181,6 +187,11 @@
 </div>
 
 <br />
+
+### ✍️ 레벨 회고와 대화 기록
+
+* [레벨2 글쓰기: 모른다는 것조차 모르는 것들](https://github.com/JohnPrk/woowa-writing/blob/main/LEVEL%202%20%ED%8B%B0%EB%89%B4.md)
+* [웨지와의 석식챗](https://johnprk.github.io/woowacourse/wedge-dinner-chat/)
 
 ### 📝 학습
 
@@ -269,33 +280,35 @@ _미션별 회고는 위 표의 📖 링크에, 아래는 미션을 진행하며
 
 ## 🌗 Level 3
 
-
-> **팀 프로젝트 — 아이디어가 서비스가 되는 단계.**
-> _(예정)_
+> **사용자를 만나고, 팀을 꾸리고, 서비스를 만드는 단계.**
+> 반려견 산책 서비스 나가개를 기획하고 팀 빌딩을 시도한 뒤 비비디에 합류했습니다. 사용자 스토리 맵으로 MVP를 정하고, 도메인 설계와 코드 리뷰를 맞추며 첫 배포까지 진행했습니다.
 
 <br />
 
 ### 🗓 기간
 
-`추후 업데이트`
+`2026.07 ~ 09`
 
 <br />
 
-### 🚀 진행 미션
+### 🚀 프로젝트와 회고
 
-<div align="center">
+| 주차 | 기록 | 회고 |
+|:---:|:---|:---:|
+| 1주차 | 나가개 프로토타입과 사용자 인터뷰, 유도 질문을 돌아본 과정 | [📖 나가개](https://johnprk.github.io/woowacourse/level3-week1/) |
+| 2~3주차 | 가설 검증과 팀 빌딩을 돌아보고 나가개를 접기까지 | [📖 나가개를 접었다](https://johnprk.github.io/woowacourse/level3-week2-3/) |
+| 4~5주차 | 비비디 합류, 결혼 준비 도메인 조사와 MVP 범위 조정 | [📖 기능을 줄이자고 했다](https://johnprk.github.io/woowacourse/level3-week4-5/) |
+| 6주차 | 사용자 스토리 맵과 결혼 준비 항목 123개 정리 | [📖 개발 전에 싱크를 다 맞췄다](https://johnprk.github.io/woowacourse/level3-week6/) |
+| 7~8주차 | AI 개발 규칙, 도메인과 영속성 분리, 코드 리뷰와 첫 배포 | [📖 바로 읽히는 코드를 보고 싶었다](https://johnprk.github.io/woowacourse/level3-week7-8/) |
 
-| 주차 | 미션 | 요구사항 | 저장소 | PR | 회고 |
-|:---:|:---|:---|:---:|:---:|:---:|
-| — | _(예정)_ | — | — | — | — |
-
-</div>
+* [비비디 저장소](https://github.com/woowacourse-teams/2026-bibbidi)
+* [레벨3 글쓰기: 내가 맡은 일부터 빼자고 말했다](https://github.com/JohnPrk/woowa-writing/blob/main/LEVEL%203%20%ED%8B%B0%EB%89%B4.md)
 
 <br />
 
 ### 📝 학습
 
-_레벨이 시작되면 이곳에 블로그 포스팅이 쌓입니다._
+* [InnoDB 레코드 한 줄은 어디서 시작해서 어디서 끝나는가](https://johnprk.github.io/dev/innodb-record-anatomy/)
 
 <br />
 
@@ -306,40 +319,61 @@ _레벨이 시작되면 이곳에 블로그 포스팅이 쌓입니다._
 <br />
 <br />
 
-
 ## 🌖 Level 4
-> **인프라 · 운영 · 확장 — 내 서비스를 책임지고 수료까지 가는 단계.**
-> _(예정)_
+
+> **사용자 반응을 확인하며 서비스를 개선하고, 직접 구현하며 프레임워크의 동작을 이해하는 단계.**
+> 비비디에서는 첫 화면 실험과 사용자 행동 관측, AI 챗봇 응답 평가와 홍보를 진행했습니다. 개인 미션에서는 HTTP 서버, MVC 프레임워크, JDBC 라이브러리를 직접 구현했습니다.
 
 <br />
 
-### 🗓 기간
+### 🗓 기록 범위
 
-`추후 업데이트`
-
-<br />
-
-### 🚀 진행 미션
-
-<div align="center">
-
-| 주차 | 미션 | 요구사항 | 저장소 | PR | 회고 |
-|:---:|:---|:---|:---:|:---:|:---:|
-| — | _(예정)_ | — | — | — | — |
-
-</div>
+`2026.09 ~ 11` · 공개된 회고와 미션 PR 기준
 
 <br />
 
-### 📝 학습
+### 🚀 비비디 프로젝트 회고
 
-_레벨이 시작되면 이곳에 블로그 포스팅이 쌓입니다._
+| 스프린트 | 기록 | 회고 |
+|:---:|:---|:---:|
+| 1 | 첫 화면 A/B 실험, PostHog 행동 관측과 세션 리플레이, 홍보와 사용자 피드백 | [📖 스프린트1](https://johnprk.github.io/woowacourse/level4-sprint1/) |
+| 2 | AI 챗봇 도입, 후보 모델의 응답 평가, 인스타그램 콘텐츠 제작 자동화 | [📖 스프린트2](https://johnprk.github.io/woowacourse/level4-sprint2/) |
+
+<br />
+
+### 🛠 직접 구현한 미션
+
+아래 11개 단계의 PR은 모두 머지되었습니다.
+
+| 미션 | 구현 단계 | 저장소 | PR |
+|:---|:---|:---:|:---|
+| HTTP 서버 | HTTP 서버, 로그인, Controller, 동시성 확장 | [repo](https://github.com/JohnPrk/java-http) | [1단계 #1169](https://github.com/woowacourse/java-http/pull/1169) · [2단계 #1224](https://github.com/woowacourse/java-http/pull/1224) · [3단계 #1360](https://github.com/woowacourse/java-http/pull/1360) · [4단계 #1425](https://github.com/woowacourse/java-http/pull/1425) |
+| MVC 프레임워크 | MVC 구현, 점진적인 리팩터링, JSON View | [repo](https://github.com/JohnPrk/java-mvc) | [1단계 #1353](https://github.com/woowacourse/java-mvc/pull/1353) · [2단계 #1356](https://github.com/woowacourse/java-mvc/pull/1356) · [3단계 #1363](https://github.com/woowacourse/java-mvc/pull/1363) |
+| JDBC 라이브러리 | JDBC 구현, 리팩터링, 트랜잭션, 트랜잭션 동기화 | [repo](https://github.com/JohnPrk/java-jdbc) | [1단계 #1338](https://github.com/woowacourse/java-jdbc/pull/1338) · [2단계 #1419](https://github.com/woowacourse/java-jdbc/pull/1419) · [3단계 #1460](https://github.com/woowacourse/java-jdbc/pull/1460) · [4단계 #1500](https://github.com/woowacourse/java-jdbc/pull/1500) |
+
+<br />
+
+### ✍️ 테크니컬 라이팅
+
+* [기능 목록으로는 안 맞던 팀의 그림, 사용자 스토리 맵으로 맞추기](https://github.com/JohnPrk/woowa-writing/blob/main/%ED%85%8C%ED%81%AC%EB%8B%88%EC%BB%AC%20%EB%9D%BC%EC%9D%B4%ED%8C%85%20%ED%8B%B0%EB%89%B4.md)
 
 <br />
 
 <div align="center">
 <img src="../images/한쪽 다리를 든 행성.png" width="130" alt="party planet" />
 </div>
+
+<br />
+<br />
+
+## 🤖 AI와 함께 만든 도구
+
+작업 중 필요한 도구를 직접 만들어 사용하고, 제작 과정도 블로그에 기록했습니다.
+
+| 도구 | 만든 이유 | 저장소 | 제작기 |
+|:---|:---|:---:|:---:|
+| 토큰 지키미 | 남은 AI 사용량을 작업 화면에서 바로 확인하기 위한 macOS·Windows 데스크톱 앱 | [repo](https://github.com/JohnPrk/token-guardians) | [📖](https://johnprk.github.io/app/token-guardians/why-i-built-it/) |
+| AI 리포트 | 대화 로그를 분석해 AI 사용 패턴과 활용도를 돌아보기 위한 데스크톱 앱 | [repo](https://github.com/JohnPrk/ai-usage-checkup) | [📖](https://johnprk.github.io/ai-report/why-i-scored-it/) |
 
 <br />
 <br />
